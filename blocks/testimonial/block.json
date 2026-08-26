@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpvibes/testimonial",
+	"title": "Testimonial",
+	"description": "Display a customer testimonial with author details and photo.",
+	"category": "text",
+	"icon": "format-quote",
+	"keywords": ["testimonial", "quote", "review", "author"],
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"jsx": true
+	},
+	"acf": {
+        "blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"style": "file:./style.css"
+}

@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpvibes/team-members",
+	"title": "Team Members",
+	"description": "Display a grid of team members using ACF Repeater fields.",
+	"category": "design",
+	"icon": "groups",
+	"keywords": ["team", "members", "people", "staff"],
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"jsx": true
+	},
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"style": "file:./style.css"
+}
